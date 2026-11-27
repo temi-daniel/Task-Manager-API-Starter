@@ -1,0 +1,18 @@
+kind: Application
+apiVersion: argoproj.io/v1alpha1
+metadata:
+    name: task-manager-api-starter
+    namespace: argocd
+spec:
+    project: default
+    source:
+        repoURL: https://github.com/temi-daniel/Task-Manager-API-Starter.git
+        path: kubernetes
+        targetRevision: staging
+    destination:
+        server: https://kubernetes.default.svc
+        namespace: task-manager-api-starter
+    syncPolicy:
+        automated:
+            prune: true
+            selfHeal: true
