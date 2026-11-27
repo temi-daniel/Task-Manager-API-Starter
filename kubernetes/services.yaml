@@ -1,7 +1,7 @@
 kind: Service
 apiVersion: v1
 metadata:
-  name: task-mnanger-api-starter
+  name: task-manager-api-starter
   namespace: task-manager-api-starter
   labels:
     app: task-manager-api-starter
