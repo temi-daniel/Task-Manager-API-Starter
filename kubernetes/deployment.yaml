@@ -32,7 +32,7 @@ spec:
                 cpu: "250m"
           readinessProbe:
             httpGet:
-            path: /health
-            port: 3000
+              path: /health
+              port: 3000
           initialDelaySeconds: 5
           periodSeconds: 10
