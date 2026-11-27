@@ -1,0 +1,17 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name: task-mnanger-api-starter
+  namespace: task-manager-api-starter
+  labels:
+    app: task-manager-api-starter
+spec:
+  type: ClusterIP
+  selector:
+    app: task-manager-api-starter
+  ports:
+    - protocol: TCP
+      port: 3000
+      targetPort: 3000
+
+
