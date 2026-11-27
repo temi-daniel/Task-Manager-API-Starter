@@ -30,9 +30,4 @@ spec:
               requests:
                 memory: "64Mi"
                 cpu: "250m"
-          readinessProbe:
-            httpGet:
-              path: /health
-              port: 3000
-          initialDelaySeconds: 5
-          periodSeconds: 10
+
